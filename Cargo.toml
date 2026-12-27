@@ -1,0 +1,15 @@
+[package]
+name = "ti-basic"
+version = "0.1.0"
+edition = "2021"
+description = "TI-99/4A console BASIC in a terminal, with braille graphics"
+license = "Apache-2.0"
+
+[dependencies]
+flate2 = "1"
+libc = "0.2"
+# --screenshot writes PNG.
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[profile.release]
+panic = "unwind"
